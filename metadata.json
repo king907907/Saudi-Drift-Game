@@ -1,0 +1,6 @@
+{
+  "name": "CAMRY DRIFT",
+  "description": "Saudi Open-World 2019 Toyota Camry Driving & Drifting Game — Standard & Grande GCC Edition",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
